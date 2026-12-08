@@ -37,17 +37,17 @@ function Hero() {
               <div className="flex items-center gap-2.5 flex-wrap max-[900px]:justify-center">
                 <span className="font-mono text-text-light">Python</span>
                 <span className="text-gray-300">•</span>
-                <span className="font-mono text-text-light">React</span>
-                <span className="text-gray-300">•</span>
-                <span className="font-mono text-text-light">AI & ML</span>
-                <span className="text-gray-300">•</span>
                 <span className="font-mono text-text-light">Java</span>
-                <span className="text-gray-300">•</span>
-                <span className="font-mono text-text-light">Django</span>
                 <span className="text-gray-300">•</span>
                 <span className="font-mono text-text-light">JavaScript</span>
                 <span className="text-gray-300">•</span>
                 <span className="font-mono text-text-light">SQL</span>
+                <span className="text-gray-300">•</span>
+                <span className="font-mono text-text-light">AI & ML</span>
+                <span className="text-gray-300">•</span>
+                <span className="font-mono text-text-light">React</span>
+                <span className="text-gray-300">•</span>
+                <span className="font-mono text-text-light">Django</span>
               </div>
             </div>
           </div>
