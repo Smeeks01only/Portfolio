@@ -16,9 +16,107 @@ __turbopack_context__.s([
 var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/node_modules/next/dist/server/route-modules/app-page/vendored/rsc/react-jsx-dev-runtime.js [app-rsc] (ecmascript)");
 ;
 ;
+const SITE_URL = "https://www.tinashebasil.app";
 const metadata = {
-    title: "Tinashe's Portfolio Website",
-    description: "Tinashe Basil Dzikiti — Full-Stack Developer specializing in React and Python. Building accessible, pixel-perfect web applications."
+    metadataBase: new URL(SITE_URL),
+    title: "Tinashe Dzikiti — Software Engineer, AI Engineer & Web Developer",
+    description: "Official portfolio of Tinashe Dzikiti (Tinashe Basil Dzikiti) — Software Engineer, AI Engineer, and Full-Stack Web Developer specializing in React, Next.js, Python, Django, and Machine Learning.",
+    keywords: [
+        "Tinashe Dzikiti",
+        "Tinashe Basil Dzikiti",
+        "Software Engineer",
+        "AI Engineer",
+        "Full-Stack Web Developer",
+        "React Developer",
+        "Python Developer",
+        "Django",
+        "Harare Zimbabwe"
+    ],
+    authors: [
+        {
+            name: "Tinashe Basil Dzikiti",
+            url: SITE_URL
+        }
+    ],
+    creator: "Tinashe Basil Dzikiti",
+    alternates: {
+        canonical: "/"
+    },
+    robots: {
+        index: true,
+        follow: true,
+        googleBot: {
+            index: true,
+            follow: true,
+            "max-snippet": -1,
+            "max-image-preview": "large",
+            "max-video-preview": -1
+        }
+    },
+    openGraph: {
+        type: "website",
+        url: SITE_URL,
+        title: "Tinashe Dzikiti — Software Engineer, AI Engineer & Web Developer",
+        description: "Official portfolio of Tinashe Dzikiti (Tinashe Basil Dzikiti) — Software Engineer, AI Engineer & Full-Stack Web Developer.",
+        siteName: "Tinashe Dzikiti",
+        locale: "en_US",
+        images: [
+            {
+                url: "/Smeeks_Logo.png",
+                width: 512,
+                height: 512,
+                alt: "Tinashe Dzikiti Portfolio"
+            }
+        ]
+    },
+    twitter: {
+        card: "summary_large_image",
+        creator: "@_T_Basil",
+        title: "Tinashe Dzikiti — Software Engineer, AI Engineer & Web Developer",
+        description: "Official portfolio of Tinashe Dzikiti (Tinashe Basil Dzikiti) — Software Engineer, AI Engineer & Full-Stack Web Developer.",
+        images: [
+            "/Smeeks_Logo.png"
+        ]
+    }
+};
+const jsonLd = {
+    "@context": "https://schema.org",
+    "@graph": [
+        {
+            "@type": "Person",
+            "@id": `${SITE_URL}/#person`,
+            name: "Tinashe Dzikiti",
+            alternateName: "Tinashe Basil Dzikiti",
+            url: SITE_URL,
+            email: "mailto:sirbasil.1000@gmail.com",
+            jobTitle: "Software Engineer, AI Engineer & Web Developer",
+            description: "Software Engineer, AI Engineer, and Full-Stack Web Developer based in Harare, Zimbabwe.",
+            address: {
+                "@type": "PostalAddress",
+                addressLocality: "Harare",
+                addressCountry: "ZW"
+            },
+            alumniOf: {
+                "@type": "CollegeOrUniversity",
+                name: "University of Zimbabwe"
+            },
+            sameAs: [
+                "https://github.com/Smeeks01only",
+                "https://www.linkedin.com/in/tinashe-dzikiti-a660092a2",
+                "https://x.com/_T_Basil"
+            ]
+        },
+        {
+            "@type": "WebSite",
+            "@id": `${SITE_URL}/#website`,
+            url: SITE_URL,
+            name: "Tinashe Dzikiti",
+            description: "Personal portfolio website of Tinashe Basil Dzikiti",
+            publisher: {
+                "@id": `${SITE_URL}/#person`
+            }
+        }
+    ]
 };
 const themeScript = `
   (function() {
@@ -46,7 +144,7 @@ function RootLayout({ children }) {
                         href: "/Smeeks_Logo.png"
                     }, void 0, false, {
                         fileName: "[project]/src/app/layout.jsx",
-                        lineNumber: 26,
+                        lineNumber: 121,
                         columnNumber: 9
                     }, this),
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("link", {
@@ -54,7 +152,7 @@ function RootLayout({ children }) {
                         href: "https://fonts.googleapis.com"
                     }, void 0, false, {
                         fileName: "[project]/src/app/layout.jsx",
-                        lineNumber: 27,
+                        lineNumber: 122,
                         columnNumber: 9
                     }, this),
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("link", {
@@ -63,7 +161,7 @@ function RootLayout({ children }) {
                         crossOrigin: "anonymous"
                     }, void 0, false, {
                         fileName: "[project]/src/app/layout.jsx",
-                        lineNumber: 28,
+                        lineNumber: 123,
                         columnNumber: 9
                     }, this),
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("link", {
@@ -71,7 +169,7 @@ function RootLayout({ children }) {
                         rel: "stylesheet"
                     }, void 0, false, {
                         fileName: "[project]/src/app/layout.jsx",
-                        lineNumber: 29,
+                        lineNumber: 124,
                         columnNumber: 9
                     }, this),
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("script", {
@@ -80,26 +178,36 @@ function RootLayout({ children }) {
                         }
                     }, void 0, false, {
                         fileName: "[project]/src/app/layout.jsx",
-                        lineNumber: 30,
+                        lineNumber: 125,
+                        columnNumber: 9
+                    }, this),
+                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("script", {
+                        type: "application/ld+json",
+                        dangerouslySetInnerHTML: {
+                            __html: JSON.stringify(jsonLd)
+                        }
+                    }, void 0, false, {
+                        fileName: "[project]/src/app/layout.jsx",
+                        lineNumber: 126,
                         columnNumber: 9
                     }, this)
                 ]
             }, void 0, true, {
                 fileName: "[project]/src/app/layout.jsx",
-                lineNumber: 25,
+                lineNumber: 120,
                 columnNumber: 7
             }, this),
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("body", {
                 children: children
             }, void 0, false, {
                 fileName: "[project]/src/app/layout.jsx",
-                lineNumber: 32,
+                lineNumber: 131,
                 columnNumber: 7
             }, this)
         ]
     }, void 0, true, {
         fileName: "[project]/src/app/layout.jsx",
-        lineNumber: 24,
+        lineNumber: 119,
         columnNumber: 5
     }, this);
 }

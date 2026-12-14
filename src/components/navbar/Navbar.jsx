@@ -106,15 +106,49 @@ function Navbar() {
   ];
 
   return (
-    <nav className="fixed top-4 left-0 w-full z-[1000] px-4 sm:px-6 pointer-events-none">
+    <nav className="fixed top-5 left-0 w-full z-[1000] px-4 sm:px-6 pointer-events-none">
       <div className="flex justify-between items-center w-full max-w-[1440px] mx-auto gap-3">
         {/* Detached Logo Pill */}
         <a
           href="#home"
           onClick={() => setMenuOpen(false)}
-          className={`pointer-events-auto flex items-center justify-center w-12 h-12 rounded-full group z-[1001] hover:scale-105 ${glassPill}`}
+          className={`pointer-events-auto relative flex items-center justify-center w-12 h-12 rounded-full group z-[1001] hover:scale-105 ${glassPill}`}
           aria-label="Home"
         >
+          {/* Festive Santa Hat sitting on top of the circle */}
+          <svg
+            viewBox="0 0 36 30"
+            aria-hidden="true"
+            className="w-[44px] h-[36px] absolute -top-[19px] left-1/2 -translate-x-[44%] rotate-[10deg] drop-shadow-sm pointer-events-none z-10 transition-transform duration-300 group-hover:rotate-[16deg]"
+          >
+            {/* Red hat body */}
+            <path
+              d="M6 21 C7 10, 16 3, 27 7 C24 11, 23 15, 25 21 Z"
+              fill="#DC2626"
+              stroke="#991B1B"
+              strokeWidth="0.8"
+            />
+            {/* Pom-pom */}
+            <circle
+              cx="29"
+              cy="8.5"
+              r="3.2"
+              fill="#FFFFFF"
+              stroke="#D1D5DB"
+              strokeWidth="0.8"
+            />
+            {/* White fur trim */}
+            <rect
+              x="4"
+              y="19.5"
+              width="23"
+              height="5.5"
+              rx="2.75"
+              fill="#FFFFFF"
+              stroke="#D1D5DB"
+              strokeWidth="0.8"
+            />
+          </svg>
           <img
             src={Smeeks.src}
             alt="Smeeks Logo"
